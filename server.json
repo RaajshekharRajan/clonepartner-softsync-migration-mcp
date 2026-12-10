@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.clonepartner/softsync-migration",
+  "title": "SoftSync Migration (ClonePartner Express)",
+  "description": "Move records into SoftSync from HubSpot. Free sample first.",
+  "version": "1.0.0",
+  "websiteUrl": "https://softsync.clonepartner.com",
+  "icons": [
+    {
+      "src": "https://clonepartner.com/favicon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://softsync.clonepartner.com/mcp"
+    }
+  ]
+}
